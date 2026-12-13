@@ -1,7 +1,10 @@
 {
   "expo": {
     "name": "lotus",
-    "slug": "lotus",
+    "slug": "lotus-dev",
+    "extra": {
+      "eas": { "projectId": "5c4a6894-49cc-42be-b806-e34eece84751" }
+    },
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
