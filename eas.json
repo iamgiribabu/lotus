@@ -1,0 +1,6 @@
+{
+  "build": {
+    "preview": { "distribution": "internal", "environment": "preview", "env": { "APP_ENV": "dev" }, "android": { "buildType": "apk" } },
+    "production": { "environment": "production", "env": { "APP_ENV": "prod" } }
+  }
+}
